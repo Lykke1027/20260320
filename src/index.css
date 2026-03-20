@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Microsoft JhengHei", "微軟正黑體", "PingFang TC", "Heiti TC", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
